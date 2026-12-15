@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oshuhrat.github.io/afrosiyob-tickets/sitemap.xml
