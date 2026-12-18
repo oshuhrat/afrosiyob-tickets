@@ -12,6 +12,7 @@
 - [Ташкент — Самарканд](https://afrosiyob.alo.uz/routes/tashkent-samarkand.html)
 - [Ташкент — Бухара](https://afrosiyob.alo.uz/routes/tashkent-bukhara.html)
 - [Самарканд — Бухара](https://afrosiyob.alo.uz/routes/samarkand-bukhara.html)
+- [Билеты на Новый год](https://afrosiyob.alo.uz/holidays/new-year.html)
 
 ## Бот
 - https://t.me/AfrosiyabBot
